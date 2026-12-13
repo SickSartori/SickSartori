@@ -24,444 +24,438 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 </style>
 <rect x=".5" y=".5" width="883" height="213" rx="14" fill="url(#bg)" stroke="#3d141a"/>
 <g clip-path="url(#card)">
-<circle class="d" cx="22.1" cy="21.2" r=".7"/>
-<circle class="d" cx="29.9" cy="52.8" r=".7"/>
-<circle class="d" cx="22.2" cy="65.3" r=".7"/>
-<circle class="d" cx="26.4" cy="92.6" r=".7"/>
-<circle class="d" cx="26.6" cy="114.7" r=".7"/>
-<circle class="d" cx="26.8" cy="137.0" r=".7"/>
-<circle class="d" cx="26.5" cy="158.6" r=".7"/>
-<circle class="d" cx="42.7" cy="26.9" r=".7"/>
-<circle class="d" cx="42.9" cy="49.0" r=".7"/>
-<circle class="d" cx="42.5" cy="70.7" r=".7"/>
-<circle class="d" cx="42.7" cy="92.9" r=".7"/>
-<circle class="d" cx="42.4" cy="114.6" r=".7"/>
-<circle class="d" cx="42.6" cy="136.7" r=".7"/>
+<circle class="d" cx="26.7" cy="26.9" r=".7"/>
+<circle class="d" cx="26.9" cy="49.0" r=".7"/>
+<circle class="d" cx="26.5" cy="70.7" r=".7"/>
+<circle class="d" cx="26.7" cy="92.9" r=".7"/>
+<circle class="d" cx="26.4" cy="114.6" r=".7"/>
+<circle class="d" cx="26.6" cy="136.7" r=".7"/>
+<circle class="d" cx="28.8" cy="161.5" r=".7"/>
+<circle class="d" cx="44.6" cy="29.3" r=".7"/>
+<circle class="d" cx="44.7" cy="51.3" r=".7"/>
+<circle class="d" cx="45.0" cy="73.8" r=".7"/>
+<circle class="d" cx="45.1" cy="95.8" r=".7"/>
+<circle class="d" cx="44.9" cy="117.6" r=".7"/>
+<circle class="d" cx="44.9" cy="139.6" r=".7"/>
 <circle class="d" cx="44.8" cy="161.5" r=".7"/>
-<circle class="d" cx="60.6" cy="29.3" r=".7"/>
-<circle class="d" cx="60.7" cy="51.3" r=".7"/>
-<circle class="d" cx="61.0" cy="73.8" r=".7"/>
-<circle class="d" cx="61.1" cy="95.8" r=".7"/>
-<circle class="d" cx="60.9" cy="117.6" r=".7"/>
-<circle class="d" cx="60.9" cy="139.6" r=".7"/>
-<circle class="d" cx="60.8" cy="161.5" r=".7"/>
-<circle class="d" cx="76.8" cy="29.5" r=".7"/>
-<circle class="d" cx="76.6" cy="51.3" r=".7"/>
-<circle class="d" cx="73.4" cy="69.2" r=".7"/>
-<circle class="d" cx="73.6" cy="91.4" r=".7"/>
-<circle class="d" cx="73.1" cy="112.9" r=".7"/>
-<circle class="d" cx="73.3" cy="135.2" r=".7"/>
-<circle class="d" cx="73.0" cy="156.7" r=".7"/>
-<circle class="d" cx="89.2" cy="25.0" r=".7"/>
-<circle class="d" cx="89.4" cy="47.2" r=".7"/>
-<circle class="d" cx="89.1" cy="68.9" r=".7"/>
-<circle class="d" cx="89.3" cy="91.1" r=".7"/>
-<circle class="d" cx="89.0" cy="112.7" r=".7"/>
-<circle class="d" cx="89.1" cy="134.9" r=".7"/>
-<circle class="d" cx="92.4" cy="161.0" r=".7"/>
-<circle class="d" cx="108.7" cy="29.4" r=".7"/>
-<circle class="d" cx="108.5" cy="51.1" r=".7"/>
-<circle class="d" cx="108.3" cy="73.0" r=".7"/>
-<circle class="d" cx="108.7" cy="95.3" r=".7"/>
-<circle class="d" cx="108.5" cy="117.1" r=".7"/>
-<circle class="d" cx="108.8" cy="139.4" r=".7"/>
-<circle class="d" cx="108.6" cy="161.3" r=".7"/>
-<circle class="d" cx="124.4" cy="29.0" r=".7"/>
-<circle class="d" cx="124.7" cy="51.4" r=".7"/>
+<circle class="d" cx="60.8" cy="29.5" r=".7"/>
+<circle class="d" cx="60.6" cy="51.3" r=".7"/>
+<circle class="d" cx="57.4" cy="69.2" r=".7"/>
+<circle class="d" cx="57.6" cy="91.4" r=".7"/>
+<circle class="d" cx="57.1" cy="112.9" r=".7"/>
+<circle class="d" cx="57.3" cy="135.2" r=".7"/>
+<circle class="d" cx="57.0" cy="156.7" r=".7"/>
+<circle class="d" cx="73.2" cy="25.0" r=".7"/>
+<circle class="d" cx="73.4" cy="47.2" r=".7"/>
+<circle class="d" cx="73.1" cy="68.9" r=".7"/>
+<circle class="d" cx="73.3" cy="91.1" r=".7"/>
+<circle class="d" cx="73.0" cy="112.7" r=".7"/>
+<circle class="d" cx="73.1" cy="134.9" r=".7"/>
+<circle class="d" cx="76.4" cy="161.0" r=".7"/>
+<circle class="d" cx="92.7" cy="29.4" r=".7"/>
+<circle class="d" cx="92.5" cy="51.1" r=".7"/>
+<circle class="d" cx="92.3" cy="73.0" r=".7"/>
+<circle class="d" cx="92.7" cy="95.3" r=".7"/>
+<circle class="d" cx="92.5" cy="117.1" r=".7"/>
+<circle class="d" cx="92.8" cy="139.4" r=".7"/>
+<circle class="d" cx="92.6" cy="161.3" r=".7"/>
+<circle class="d" cx="108.4" cy="29.0" r=".7"/>
+<circle class="d" cx="108.7" cy="51.4" r=".7"/>
+<circle class="d" cx="103.9" cy="67.4" r=".7"/>
+<circle class="d" cx="104.1" cy="89.5" r=".7"/>
+<circle class="d" cx="104.0" cy="111.5" r=".7"/>
+<circle class="d" cx="104.2" cy="133.7" r=".7"/>
+<circle class="d" cx="104.1" cy="155.7" r=".7"/>
+<circle class="d" cx="119.8" cy="23.2" r=".7"/>
+<circle class="d" cx="119.7" cy="45.2" r=".7"/>
 <circle class="d" cx="119.9" cy="67.4" r=".7"/>
-<circle class="d" cx="120.1" cy="89.5" r=".7"/>
-<circle class="d" cx="120.0" cy="111.5" r=".7"/>
-<circle class="d" cx="120.2" cy="133.7" r=".7"/>
-<circle class="d" cx="120.1" cy="155.7" r=".7"/>
-<circle class="d" cx="135.8" cy="23.2" r=".7"/>
-<circle class="d" cx="135.7" cy="45.2" r=".7"/>
-<circle class="d" cx="135.9" cy="67.4" r=".7"/>
-<circle class="d" cx="135.9" cy="89.4" r=".7"/>
-<circle class="d" cx="136.1" cy="111.5" r=".7"/>
-<circle class="d" cx="139.3" cy="137.6" r=".7"/>
-<circle class="d" cx="139.1" cy="159.5" r=".7"/>
-<circle class="d" cx="153.3" cy="25.1" r=".7"/>
+<circle class="d" cx="119.9" cy="89.4" r=".7"/>
+<circle class="d" cx="120.1" cy="111.5" r=".7"/>
+<circle class="d" cx="123.3" cy="137.6" r=".7"/>
+<circle class="d" cx="123.1" cy="159.5" r=".7"/>
+<circle class="d" cx="137.3" cy="25.1" r=".7"/>
+<circle class="d" cx="137.3" cy="47.1" r=".7"/>
+<circle class="d" cx="137.6" cy="69.6" r=".7"/>
+<circle class="d" cx="137.7" cy="91.6" r=".7"/>
+<circle class="d" cx="137.5" cy="113.4" r=".7"/>
+<circle class="d" cx="137.6" cy="135.4" r=".7"/>
+<circle class="d" cx="137.4" cy="157.3" r=".7"/>
+<circle class="d" cx="153.5" cy="25.3" r=".7"/>
 <circle class="d" cx="153.3" cy="47.1" r=".7"/>
-<circle class="d" cx="153.6" cy="69.6" r=".7"/>
-<circle class="d" cx="153.7" cy="91.6" r=".7"/>
-<circle class="d" cx="153.5" cy="113.4" r=".7"/>
-<circle class="d" cx="153.6" cy="135.4" r=".7"/>
-<circle class="d" cx="153.4" cy="157.3" r=".7"/>
-<circle class="d" cx="169.5" cy="25.3" r=".7"/>
-<circle class="d" cx="169.3" cy="47.1" r=".7"/>
-<circle class="d" cx="166.0" cy="65.1" r=".7"/>
-<circle class="d" cx="166.2" cy="87.2" r=".7"/>
-<circle class="d" cx="166.1" cy="109.2" r=".7"/>
-<circle class="d" cx="166.3" cy="131.4" r=".7"/>
-<circle class="d" cx="189.9" cy="52.9" r=".7"/>
-<circle class="d" cx="182.2" cy="109.2" r=".7"/>
-<circle class="d" cx="186.5" cy="136.6" r=".7"/>
-<circle class="d" cx="202.6" cy="26.8" r=".7"/>
-<circle class="d" cx="202.5" cy="48.6" r=".7"/>
-<circle class="d" cx="202.8" cy="70.9" r=".7"/>
-<circle class="d" cx="202.6" cy="92.8" r=".7"/>
-<circle class="d" cx="202.9" cy="115.1" r=".7"/>
-<circle class="d" cx="202.7" cy="136.9" r=".7"/>
-<circle class="d" cx="202.5" cy="158.6" r=".7"/>
-<circle class="d" cx="214.9" cy="22.0" r=".7"/>
-<circle class="d" cx="214.8" cy="44.0" r=".7"/>
-<circle class="d" cx="215.0" cy="66.2" r=".7"/>
-<circle class="d" cx="214.9" cy="88.2" r=".7"/>
-<circle class="d" cx="215.1" cy="110.3" r=".7"/>
-<circle class="d" cx="215.0" cy="132.3" r=".7"/>
-<circle class="d" cx="215.2" cy="154.5" r=".7"/>
-<circle class="d" cx="231.2" cy="22.5" r=".7"/>
-<circle class="d" cx="234.4" cy="92.6" r=".7"/>
-<circle class="d" cx="234.5" cy="114.6" r=".7"/>
-<circle class="d" cx="234.3" cy="136.4" r=".7"/>
-<circle class="d" cx="234.4" cy="158.4" r=".7"/>
-<circle class="d" cx="250.2" cy="26.3" r=".7"/>
-<circle class="d" cx="250.2" cy="48.3" r=".7"/>
-<circle class="d" cx="250.6" cy="70.7" r=".7"/>
-<circle class="d" cx="250.6" cy="92.7" r=".7"/>
-<circle class="d" cx="250.4" cy="114.6" r=".7"/>
-<circle class="d" cx="248.2" cy="133.8" r=".7"/>
-<circle class="d" cx="248.4" cy="156.0" r=".7"/>
-<circle class="d" cx="264.1" cy="23.7" r=".7"/>
-<circle class="d" cx="264.3" cy="45.8" r=".7"/>
-<circle class="d" cx="264.0" cy="67.5" r=".7"/>
-<circle class="d" cx="264.2" cy="89.7" r=".7"/>
-<circle class="d" cx="264.3" cy="112.0" r=".7"/>
-<circle class="d" cx="264.0" cy="133.5" r=".7"/>
-<circle class="d" cx="264.2" cy="155.8" r=".7"/>
-<circle class="d" cx="280.4" cy="24.0" r=".7"/>
-<circle class="d" cx="283.7" cy="50.1" r=".7"/>
-<circle class="d" cx="282.1" cy="114.1" r=".7"/>
-<circle class="d" cx="281.9" cy="135.9" r=".7"/>
-<circle class="d" cx="282.2" cy="158.2" r=".7"/>
-<circle class="d" cx="298.0" cy="26.1" r=".7"/>
-<circle class="d" cx="298.3" cy="48.4" r=".7"/>
-<circle class="d" cx="298.1" cy="70.2" r=".7"/>
-<circle class="d" cx="297.9" cy="91.9" r=".7"/>
-<circle class="d" cx="294.5" cy="131.7" r=".7"/>
-<circle class="d" cx="294.7" cy="153.8" r=".7"/>
-<circle class="d" cx="310.9" cy="22.1" r=".7"/>
-<circle class="d" cx="310.6" cy="43.7" r=".7"/>
-<circle class="d" cx="310.8" cy="132.0" r=".7"/>
-<circle class="d" cx="328.7" cy="68.4" r=".7"/>
-<circle class="d" cx="329.1" cy="112.9" r=".7"/>
-<circle class="d" cx="329.1" cy="134.9" r=".7"/>
-<circle class="d" cx="329.0" cy="156.7" r=".7"/>
-<circle class="d" cx="349.4" cy="118.3" r=".7"/>
-<circle class="d" cx="346.2" cy="136.2" r=".7"/>
-<circle class="d" cx="345.9" cy="157.9" r=".7"/>
-<circle class="d" cx="362.1" cy="26.1" r=".7"/>
-<circle class="d" cx="361.8" cy="47.8" r=".7"/>
-<circle class="d" cx="362.0" cy="69.9" r=".7"/>
-<circle class="d" cx="362.2" cy="92.2" r=".7"/>
-<circle class="d" cx="381.2" cy="118.0" r=".7"/>
-<circle class="d" cx="381.6" cy="140.5" r=".7"/>
-<circle class="d" cx="381.4" cy="162.2" r=".7"/>
-<circle class="d" cx="397.2" cy="30.0" r=".7"/>
-<circle class="d" cx="397.5" cy="52.3" r=".7"/>
-<circle class="d" cx="397.3" cy="74.2" r=".7"/>
+<circle class="d" cx="150.0" cy="65.1" r=".7"/>
+<circle class="d" cx="150.2" cy="87.2" r=".7"/>
+<circle class="d" cx="150.1" cy="109.2" r=".7"/>
+<circle class="d" cx="150.3" cy="131.4" r=".7"/>
+<circle class="d" cx="173.9" cy="52.9" r=".7"/>
+<circle class="d" cx="166.2" cy="109.2" r=".7"/>
+<circle class="d" cx="170.5" cy="136.6" r=".7"/>
+<circle class="d" cx="186.6" cy="26.8" r=".7"/>
+<circle class="d" cx="186.5" cy="48.6" r=".7"/>
+<circle class="d" cx="186.8" cy="70.9" r=".7"/>
+<circle class="d" cx="186.6" cy="92.8" r=".7"/>
+<circle class="d" cx="186.9" cy="115.1" r=".7"/>
+<circle class="d" cx="186.7" cy="136.9" r=".7"/>
+<circle class="d" cx="186.5" cy="158.6" r=".7"/>
+<circle class="d" cx="198.9" cy="22.0" r=".7"/>
+<circle class="d" cx="198.8" cy="44.0" r=".7"/>
+<circle class="d" cx="199.0" cy="66.2" r=".7"/>
+<circle class="d" cx="198.9" cy="88.2" r=".7"/>
+<circle class="d" cx="199.1" cy="110.3" r=".7"/>
+<circle class="d" cx="199.0" cy="132.3" r=".7"/>
+<circle class="d" cx="199.2" cy="154.5" r=".7"/>
+<circle class="d" cx="215.2" cy="22.5" r=".7"/>
+<circle class="d" cx="218.4" cy="92.6" r=".7"/>
+<circle class="d" cx="218.5" cy="114.6" r=".7"/>
+<circle class="d" cx="218.3" cy="136.4" r=".7"/>
+<circle class="d" cx="218.4" cy="158.4" r=".7"/>
+<circle class="d" cx="234.2" cy="26.3" r=".7"/>
+<circle class="d" cx="234.2" cy="48.3" r=".7"/>
+<circle class="d" cx="234.6" cy="70.7" r=".7"/>
+<circle class="d" cx="234.6" cy="92.7" r=".7"/>
+<circle class="d" cx="234.4" cy="114.6" r=".7"/>
+<circle class="d" cx="232.2" cy="133.8" r=".7"/>
+<circle class="d" cx="232.4" cy="156.0" r=".7"/>
+<circle class="d" cx="248.1" cy="23.7" r=".7"/>
+<circle class="d" cx="248.3" cy="45.8" r=".7"/>
+<circle class="d" cx="248.0" cy="67.5" r=".7"/>
+<circle class="d" cx="248.2" cy="89.7" r=".7"/>
+<circle class="d" cx="248.3" cy="112.0" r=".7"/>
+<circle class="d" cx="248.0" cy="133.5" r=".7"/>
+<circle class="d" cx="248.2" cy="155.8" r=".7"/>
+<circle class="d" cx="264.4" cy="24.0" r=".7"/>
+<circle class="d" cx="267.7" cy="50.1" r=".7"/>
+<circle class="d" cx="266.1" cy="114.1" r=".7"/>
+<circle class="d" cx="265.9" cy="135.9" r=".7"/>
+<circle class="d" cx="266.2" cy="158.2" r=".7"/>
+<circle class="d" cx="282.0" cy="26.1" r=".7"/>
+<circle class="d" cx="282.3" cy="48.4" r=".7"/>
+<circle class="d" cx="282.1" cy="70.2" r=".7"/>
+<circle class="d" cx="281.9" cy="91.9" r=".7"/>
+<circle class="d" cx="278.5" cy="131.7" r=".7"/>
+<circle class="d" cx="278.7" cy="153.8" r=".7"/>
+<circle class="d" cx="294.9" cy="22.1" r=".7"/>
+<circle class="d" cx="294.6" cy="43.7" r=".7"/>
+<circle class="d" cx="294.8" cy="132.0" r=".7"/>
+<circle class="d" cx="312.7" cy="68.4" r=".7"/>
+<circle class="d" cx="313.1" cy="112.9" r=".7"/>
+<circle class="d" cx="313.1" cy="134.9" r=".7"/>
+<circle class="d" cx="313.0" cy="156.7" r=".7"/>
+<circle class="d" cx="333.4" cy="118.3" r=".7"/>
+<circle class="d" cx="330.2" cy="136.2" r=".7"/>
+<circle class="d" cx="329.9" cy="157.9" r=".7"/>
+<circle class="d" cx="346.1" cy="26.1" r=".7"/>
+<circle class="d" cx="345.8" cy="47.8" r=".7"/>
+<circle class="d" cx="346.0" cy="69.9" r=".7"/>
+<circle class="d" cx="346.2" cy="92.2" r=".7"/>
+<circle class="d" cx="365.2" cy="118.0" r=".7"/>
+<circle class="d" cx="365.6" cy="140.5" r=".7"/>
+<circle class="d" cx="365.4" cy="162.2" r=".7"/>
+<circle class="d" cx="381.2" cy="30.0" r=".7"/>
+<circle class="d" cx="381.5" cy="52.3" r=".7"/>
+<circle class="d" cx="381.3" cy="74.2" r=".7"/>
+<circle class="d" cx="377.0" cy="90.8" r=".7"/>
+<circle class="d" cx="376.7" cy="112.3" r=".7"/>
+<circle class="d" cx="376.6" cy="134.3" r=".7"/>
+<circle class="d" cx="376.8" cy="156.4" r=".7"/>
+<circle class="d" cx="392.7" cy="24.5" r=".7"/>
+<circle class="d" cx="392.9" cy="46.6" r=".7"/>
 <circle class="d" cx="393.0" cy="90.8" r=".7"/>
-<circle class="d" cx="392.7" cy="112.3" r=".7"/>
-<circle class="d" cx="392.6" cy="134.3" r=".7"/>
-<circle class="d" cx="392.8" cy="156.4" r=".7"/>
-<circle class="d" cx="408.7" cy="24.5" r=".7"/>
-<circle class="d" cx="408.9" cy="46.6" r=".7"/>
-<circle class="d" cx="409.0" cy="90.8" r=".7"/>
-<circle class="d" cx="409.0" cy="112.8" r=".7"/>
-<circle class="d" cx="408.7" cy="134.3" r=".7"/>
-<circle class="d" cx="412.4" cy="161.0" r=".7"/>
-<circle class="d" cx="428.2" cy="28.8" r=".7"/>
-<circle class="d" cx="426.1" cy="48.1" r=".7"/>
-<circle class="d" cx="426.1" cy="70.1" r=".7"/>
-<circle class="d" cx="425.9" cy="91.9" r=".7"/>
-<circle class="d" cx="426.0" cy="113.9" r=".7"/>
-<circle class="d" cx="425.8" cy="135.8" r=".7"/>
-<circle class="d" cx="425.9" cy="157.8" r=".7"/>
-<circle class="d" cx="442.2" cy="26.3" r=".7"/>
-<circle class="d" cx="442.2" cy="48.3" r=".7"/>
-<circle class="d" cx="442.0" cy="70.1" r=".7"/>
-<circle class="d" cx="475.1" cy="27.5" r=".7"/>
-<circle class="d" cx="475.2" cy="137.5" r=".7"/>
-<circle class="d" cx="475.0" cy="159.3" r=".7"/>
-<circle class="d" cx="491.3" cy="27.6" r=".7"/>
-<circle class="d" cx="487.8" cy="67.3" r=".7"/>
-<circle class="d" cx="487.1" cy="88.3" r=".7"/>
-<circle class="d" cx="487.0" cy="110.3" r=".7"/>
-<circle class="d" cx="487.2" cy="132.5" r=".7"/>
-<circle class="d" cx="502.8" cy="44.0" r=".7"/>
-<circle class="d" cx="503.0" cy="66.2" r=".7"/>
-<circle class="d" cx="502.9" cy="88.2" r=".7"/>
-<circle class="d" cx="522.6" cy="70.7" r=".7"/>
-<circle class="d" cx="522.5" cy="114.6" r=".7"/>
-<circle class="d" cx="522.3" cy="136.4" r=".7"/>
-<circle class="d" cx="522.4" cy="158.4" r=".7"/>
-<circle class="d" cx="538.2" cy="26.2" r=".7"/>
-<circle class="d" cx="535.9" cy="45.5" r=".7"/>
-<circle class="d" cx="536.1" cy="67.6" r=".7"/>
-<circle class="d" cx="536.3" cy="89.9" r=".7"/>
-<circle class="d" cx="536.0" cy="111.5" r=".7"/>
-<circle class="d" cx="536.2" cy="133.8" r=".7"/>
-<circle class="d" cx="552.1" cy="23.6" r=".7"/>
-<circle class="d" cx="552.3" cy="45.8" r=".7"/>
-<circle class="d" cx="552.0" cy="67.5" r=".7"/>
-<circle class="d" cx="552.1" cy="89.6" r=".7"/>
-<circle class="d" cx="555.4" cy="115.7" r=".7"/>
-<circle class="d" cx="555.7" cy="138.2" r=".7"/>
-<circle class="d" cx="551.3" cy="154.6" r=".7"/>
-<circle class="d" cx="567.4" cy="44.8" r=".7"/>
-<circle class="d" cx="567.2" cy="66.5" r=".7"/>
-<circle class="d" cx="567.5" cy="88.9" r=".7"/>
-<circle class="d" cx="567.3" cy="110.6" r=".7"/>
-<circle class="d" cx="567.1" cy="132.5" r=".7"/>
-<circle class="d" cx="567.5" cy="154.8" r=".7"/>
-<circle class="d" cx="583.3" cy="22.6" r=".7"/>
-<circle class="d" cx="588.0" cy="50.5" r=".7"/>
-<circle class="d" cx="588.2" cy="72.7" r=".7"/>
-<circle class="d" cx="587.9" cy="94.4" r=".7"/>
-<circle class="d" cx="588.1" cy="116.5" r=".7"/>
-<circle class="d" cx="587.7" cy="138.2" r=".7"/>
-<circle class="d" cx="587.9" cy="160.4" r=".7"/>
-<circle class="d" cx="604.1" cy="28.7" r=".7"/>
-<circle class="d" cx="603.8" cy="50.2" r=".7"/>
-<circle class="d" cx="604.0" cy="72.5" r=".7"/>
-<circle class="d" cx="604.2" cy="94.7" r=".7"/>
-<circle class="d" cx="598.4" cy="109.5" r=".7"/>
-<circle class="d" cx="598.2" cy="131.3" r=".7"/>
-<circle class="d" cx="598.3" cy="153.3" r=".7"/>
-<circle class="d" cx="614.1" cy="21.2" r=".7"/>
-<circle class="d" cx="614.2" cy="43.2" r=".7"/>
-<circle class="d" cx="614.0" cy="97.0" r=".7"/>
-<circle class="d" cx="614.3" cy="109.5" r=".7"/>
-<circle class="d" cx="614.4" cy="131.5" r=".7"/>
-<circle class="d" cx="614.2" cy="153.3" r=".7"/>
-<circle class="d" cx="634.9" cy="27.2" r=".7"/>
-<circle class="d" cx="634.6" cy="48.7" r=".7"/>
-<circle class="d" cx="630.8" cy="66.0" r=".7"/>
-<circle class="d" cx="631.0" cy="88.3" r=".7"/>
-<circle class="d" cx="630.7" cy="109.9" r=".7"/>
-<circle class="d" cx="630.9" cy="132.2" r=".7"/>
-<circle class="d" cx="631.1" cy="154.3" r=".7"/>
-<circle class="d" cx="646.8" cy="22.0" r=".7"/>
-<circle class="d" cx="647.0" cy="44.2" r=".7"/>
-<circle class="d" cx="646.7" cy="65.9" r=".7"/>
-<circle class="d" cx="646.8" cy="88.0" r=".7"/>
-<circle class="d" cx="650.3" cy="158.3" r=".7"/>
-<circle class="d" cx="666.1" cy="26.1" r=".7"/>
-<circle class="d" cx="666.4" cy="48.5" r=".7"/>
-<circle class="d" cx="666.5" cy="158.6" r=".7"/>
-<circle class="d" cx="685.6" cy="30.5" r=".7"/>
-<circle class="d" cx="685.7" cy="74.7" r=".7"/>
-<circle class="d" cx="685.5" cy="162.4" r=".7"/>
-<circle class="d" cx="716.0" cy="72.5" r=".7"/>
-<circle class="d" cx="716.2" cy="94.7" r=".7"/>
-<circle class="d" cx="716.3" cy="138.8" r=".7"/>
-<circle class="d" cx="711.5" cy="154.9" r=".7"/>
-<circle class="d" cx="727.4" cy="22.7" r=".7"/>
+<circle class="d" cx="393.0" cy="112.8" r=".7"/>
+<circle class="d" cx="392.7" cy="134.3" r=".7"/>
+<circle class="d" cx="396.4" cy="161.0" r=".7"/>
+<circle class="d" cx="412.2" cy="28.8" r=".7"/>
+<circle class="d" cx="410.1" cy="48.1" r=".7"/>
+<circle class="d" cx="410.1" cy="70.1" r=".7"/>
+<circle class="d" cx="409.9" cy="91.9" r=".7"/>
+<circle class="d" cx="410.0" cy="113.9" r=".7"/>
+<circle class="d" cx="409.8" cy="135.8" r=".7"/>
+<circle class="d" cx="409.9" cy="157.8" r=".7"/>
+<circle class="d" cx="426.2" cy="26.3" r=".7"/>
+<circle class="d" cx="426.2" cy="48.3" r=".7"/>
+<circle class="d" cx="426.0" cy="70.1" r=".7"/>
+<circle class="d" cx="459.1" cy="27.5" r=".7"/>
+<circle class="d" cx="459.2" cy="137.5" r=".7"/>
+<circle class="d" cx="459.0" cy="159.3" r=".7"/>
+<circle class="d" cx="475.3" cy="27.6" r=".7"/>
+<circle class="d" cx="471.8" cy="67.3" r=".7"/>
+<circle class="d" cx="471.1" cy="88.3" r=".7"/>
+<circle class="d" cx="471.0" cy="110.3" r=".7"/>
+<circle class="d" cx="471.2" cy="132.5" r=".7"/>
+<circle class="d" cx="486.8" cy="44.0" r=".7"/>
+<circle class="d" cx="487.0" cy="66.2" r=".7"/>
+<circle class="d" cx="486.9" cy="88.2" r=".7"/>
+<circle class="d" cx="506.6" cy="70.7" r=".7"/>
+<circle class="d" cx="506.5" cy="114.6" r=".7"/>
+<circle class="d" cx="506.3" cy="136.4" r=".7"/>
+<circle class="d" cx="506.4" cy="158.4" r=".7"/>
+<circle class="d" cx="522.2" cy="26.2" r=".7"/>
+<circle class="d" cx="519.9" cy="45.5" r=".7"/>
+<circle class="d" cx="520.1" cy="67.6" r=".7"/>
+<circle class="d" cx="520.3" cy="89.9" r=".7"/>
+<circle class="d" cx="520.0" cy="111.5" r=".7"/>
+<circle class="d" cx="520.2" cy="133.8" r=".7"/>
+<circle class="d" cx="536.1" cy="23.6" r=".7"/>
+<circle class="d" cx="536.3" cy="45.8" r=".7"/>
+<circle class="d" cx="536.0" cy="67.5" r=".7"/>
+<circle class="d" cx="536.1" cy="89.6" r=".7"/>
+<circle class="d" cx="539.4" cy="115.7" r=".7"/>
+<circle class="d" cx="539.7" cy="138.2" r=".7"/>
+<circle class="d" cx="535.3" cy="154.6" r=".7"/>
+<circle class="d" cx="551.4" cy="44.8" r=".7"/>
+<circle class="d" cx="551.2" cy="66.5" r=".7"/>
+<circle class="d" cx="551.5" cy="88.9" r=".7"/>
+<circle class="d" cx="551.3" cy="110.6" r=".7"/>
+<circle class="d" cx="551.1" cy="132.5" r=".7"/>
+<circle class="d" cx="551.5" cy="154.8" r=".7"/>
+<circle class="d" cx="567.3" cy="22.6" r=".7"/>
+<circle class="d" cx="572.0" cy="50.5" r=".7"/>
+<circle class="d" cx="572.2" cy="72.7" r=".7"/>
+<circle class="d" cx="571.9" cy="94.4" r=".7"/>
+<circle class="d" cx="572.1" cy="116.5" r=".7"/>
+<circle class="d" cx="571.7" cy="138.2" r=".7"/>
+<circle class="d" cx="571.9" cy="160.4" r=".7"/>
+<circle class="d" cx="588.1" cy="28.7" r=".7"/>
+<circle class="d" cx="587.8" cy="50.2" r=".7"/>
+<circle class="d" cx="588.0" cy="72.5" r=".7"/>
+<circle class="d" cx="588.2" cy="94.7" r=".7"/>
+<circle class="d" cx="582.4" cy="109.5" r=".7"/>
+<circle class="d" cx="582.2" cy="131.3" r=".7"/>
+<circle class="d" cx="582.3" cy="153.3" r=".7"/>
+<circle class="d" cx="598.1" cy="21.2" r=".7"/>
+<circle class="d" cx="598.2" cy="43.2" r=".7"/>
+<circle class="d" cx="598.0" cy="97.0" r=".7"/>
+<circle class="d" cx="598.3" cy="109.5" r=".7"/>
+<circle class="d" cx="598.4" cy="131.5" r=".7"/>
+<circle class="d" cx="598.2" cy="153.3" r=".7"/>
+<circle class="d" cx="618.9" cy="27.2" r=".7"/>
+<circle class="d" cx="618.6" cy="48.7" r=".7"/>
+<circle class="d" cx="614.8" cy="66.0" r=".7"/>
+<circle class="d" cx="615.0" cy="88.3" r=".7"/>
+<circle class="d" cx="614.7" cy="109.9" r=".7"/>
+<circle class="d" cx="614.9" cy="132.2" r=".7"/>
+<circle class="d" cx="615.1" cy="154.3" r=".7"/>
+<circle class="d" cx="630.8" cy="22.0" r=".7"/>
+<circle class="d" cx="631.0" cy="44.2" r=".7"/>
+<circle class="d" cx="630.7" cy="65.9" r=".7"/>
+<circle class="d" cx="630.8" cy="88.0" r=".7"/>
+<circle class="d" cx="634.3" cy="158.3" r=".7"/>
+<circle class="d" cx="650.1" cy="26.1" r=".7"/>
+<circle class="d" cx="650.4" cy="48.5" r=".7"/>
+<circle class="d" cx="650.5" cy="158.6" r=".7"/>
+<circle class="d" cx="669.6" cy="30.5" r=".7"/>
+<circle class="d" cx="669.7" cy="74.7" r=".7"/>
+<circle class="d" cx="669.5" cy="162.4" r=".7"/>
+<circle class="d" cx="700.0" cy="72.5" r=".7"/>
+<circle class="d" cx="700.2" cy="94.7" r=".7"/>
+<circle class="d" cx="700.3" cy="138.8" r=".7"/>
+<circle class="d" cx="695.5" cy="154.9" r=".7"/>
+<circle class="d" cx="711.4" cy="22.7" r=".7"/>
+<circle class="d" cx="711.4" cy="44.7" r=".7"/>
+<circle class="d" cx="711.7" cy="67.2" r=".7"/>
+<circle class="d" cx="711.8" cy="89.2" r=".7"/>
+<circle class="d" cx="711.6" cy="111.0" r=".7"/>
+<circle class="d" cx="711.7" cy="133.0" r=".7"/>
+<circle class="d" cx="727.5" cy="22.9" r=".7"/>
 <circle class="d" cx="727.4" cy="44.7" r=".7"/>
-<circle class="d" cx="727.7" cy="67.2" r=".7"/>
-<circle class="d" cx="727.8" cy="89.2" r=".7"/>
-<circle class="d" cx="727.6" cy="111.0" r=".7"/>
-<circle class="d" cx="727.7" cy="133.0" r=".7"/>
-<circle class="d" cx="743.5" cy="22.9" r=".7"/>
-<circle class="d" cx="743.4" cy="44.7" r=".7"/>
-<circle class="d" cx="811.4" cy="27.7" r=".7"/>
-<circle class="d" cx="823.9" cy="45.4" r=".7"/>
-<circle class="d" cx="854.7" cy="109.9" r=".7"/>
-<path class="l" pathLength="1" style="animation-delay:0.00s" d="M166.3 153.4L190.0 30.9L182.1 65.1L182.0 87.1L186.8 159.1"/>
-<path class="l" pathLength="1" style="animation-delay:0.35s" d="M230.9 44.0L234.6 70.7"/>
-<path class="l" pathLength="1" style="animation-delay:0.70s" d="M283.5 71.9L282.3 92.4"/>
-<path class="l" pathLength="1" style="animation-delay:1.05s" d="M310.7 66.0L310.9 88.1L310.6 109.8L310.5 153.7L326.7 21.8L328.9 46.6L328.8 90.4"/>
-<path class="l" pathLength="1" style="animation-delay:1.40s" d="M345.0 24.7L344.8 46.6L344.9 68.6L344.7 90.4"/>
-<path class="l" pathLength="1" style="animation-delay:1.75s" d="M361.9 113.8L362.0 136.1L362.2 158.2L381.5 30.3L381.3 52.2L381.6 74.5L381.4 96.3"/>
-<path class="l" pathLength="1" style="animation-delay:2.10s" d="M438.8 88.0L438.5 109.6L438.4 131.5L438.6 153.7L454.5 21.7L454.7 43.9L454.7 65.9L454.8 88.0L454.8 110.0L454.5 131.5L459.3 159.6L475.5 49.8L475.3 71.6L475.1 93.3L475.4 115.8"/>
-<path class="l" pathLength="1" style="animation-delay:2.45s" d="M487.1 154.5L502.8 22.0"/>
-<path class="l" pathLength="1" style="animation-delay:2.80s" d="M503.1 110.3L506.4 136.4L506.2 158.3L522.2 26.3L522.5 48.7L522.4 92.6"/>
-<path class="l" pathLength="1" style="animation-delay:3.15s" d="M650.1 114.1L650.5 136.6"/>
-<path class="l" pathLength="1" style="animation-delay:3.50s" d="M666.2 70.3L666.5 92.6L666.3 114.5L666.1 136.1L685.8 52.7L685.9 96.9L685.9 118.9L685.5 140.4L701.7 30.5L701.6 52.5L701.8 74.7L697.1 90.8L700.3 116.8L700.2 138.8L700.4 161.0L716.3 29.0L716.0 50.5L716.1 116.7"/>
-<path class="l" pathLength="1" style="animation-delay:3.85s" d="M727.5 154.9L749.1 74.0L749.3 96.1L749.5 118.4L749.2 140.0L749.4 162.3L765.6 30.4L765.3 52.1L765.5 74.3L765.1 96.0L765.3 118.1L760.6 134.3L761.0 156.7L774.7 21.9L774.8 43.9L774.6 65.8L774.6 87.8L774.4 109.6L774.5 131.6L774.8 154.1L790.9 22.1L790.7 43.9L795.4 71.8L795.1 93.4L795.1 115.4L795.2 137.5L795.2 159.5L811.3 49.7L811.5 71.8L811.4 93.8L811.1 115.4L807.9 133.4L807.8 155.2L824.1 23.6L823.7 67.1L824.0 89.5L823.8 111.2L823.6 133.1L823.9 155.4L839.8 23.2L844.5 51.2L843.5 71.8L843.1 93.5L843.3 115.6L843.0 137.3L843.2 159.5L859.4 27.8L859.1 49.3L859.3 71.6L859.5 93.8L854.5 131.7L854.8 154.0"/>
-<circle class="h" cx="328.8" cy="90.4" r="12" fill="url(#halo)" style="animation-delay:-1.57s;animation-duration:2.59s"/>
-<circle class="h" cx="362.0" cy="136.1" r="8.8" fill="url(#halo)" style="animation-delay:-2.08s;animation-duration:3.20s"/>
-<circle class="h" cx="381.3" cy="52.2" r="8.8" fill="url(#halo)" style="animation-delay:-3.84s;animation-duration:3.95s"/>
-<circle class="h" cx="381.6" cy="74.5" r="8.8" fill="url(#halo)" style="animation-delay:-3.62s;animation-duration:4.12s"/>
-<circle class="h" cx="438.5" cy="109.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.17s;animation-duration:2.05s"/>
-<circle class="h" cx="438.4" cy="131.5" r="8.8" fill="url(#halo)" style="animation-delay:-0.39s;animation-duration:2.18s"/>
-<circle class="h" cx="454.7" cy="43.9" r="8.8" fill="url(#halo)" style="animation-delay:-0.42s;animation-duration:2.20s"/>
-<circle class="h" cx="454.7" cy="65.9" r="12" fill="url(#halo)" style="animation-delay:-0.14s;animation-duration:4.14s"/>
-<circle class="h" cx="454.8" cy="88.0" r="8.8" fill="url(#halo)" style="animation-delay:-0.24s;animation-duration:2.09s"/>
-<circle class="h" cx="522.2" cy="26.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.05s;animation-duration:3.18s"/>
-<circle class="h" cx="650.5" cy="136.6" r="8.8" fill="url(#halo)" style="animation-delay:-2.29s;animation-duration:3.03s"/>
-<circle class="h" cx="666.2" cy="70.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.29s;animation-duration:3.33s"/>
-<circle class="h" cx="666.5" cy="92.6" r="8.8" fill="url(#halo)" style="animation-delay:-2.07s;animation-duration:2.89s"/>
-<circle class="h" cx="666.3" cy="114.5" r="8.8" fill="url(#halo)" style="animation-delay:-1.98s;animation-duration:3.14s"/>
-<circle class="h" cx="666.1" cy="136.1" r="8.8" fill="url(#halo)" style="animation-delay:-2.26s;animation-duration:3.01s"/>
-<circle class="h" cx="685.9" cy="96.9" r="12" fill="url(#halo)" style="animation-delay:-3.77s;animation-duration:1.81s"/>
-<circle class="h" cx="685.9" cy="118.9" r="15.2" fill="url(#halo)" style="animation-delay:-3.99s;animation-duration:1.94s"/>
-<circle class="h" cx="685.5" cy="140.4" r="8.8" fill="url(#halo)" style="animation-delay:-3.71s;animation-duration:4.17s"/>
-<circle class="h" cx="701.6" cy="52.5" r="12" fill="url(#halo)" style="animation-delay:-3.74s;animation-duration:4.19s"/>
-<circle class="h" cx="697.1" cy="90.8" r="8.8" fill="url(#halo)" style="animation-delay:-1.46s;animation-duration:2.83s"/>
-<circle class="h" cx="700.3" cy="116.8" r="12" fill="url(#halo)" style="animation-delay:-3.20s;animation-duration:3.87s"/>
-<circle class="h" cx="700.2" cy="138.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.92s;animation-duration:3.40s"/>
-<circle class="h" cx="716.3" cy="29.0" r="8.8" fill="url(#halo)" style="animation-delay:-3.23s;animation-duration:3.89s"/>
-<circle class="h" cx="716.0" cy="50.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.95s;animation-duration:3.72s"/>
-<circle class="h" cx="749.3" cy="96.1" r="12" fill="url(#halo)" style="animation-delay:-3.85s;animation-duration:3.96s"/>
-<circle class="h" cx="749.5" cy="118.4" r="15.2" fill="url(#halo)" style="animation-delay:-3.82s;animation-duration:1.84s"/>
-<circle class="h" cx="749.2" cy="140.0" r="8.8" fill="url(#halo)" style="animation-delay:-3.54s;animation-duration:4.08s"/>
-<circle class="h" cx="765.3" cy="52.1" r="12" fill="url(#halo)" style="animation-delay:-3.82s;animation-duration:3.94s"/>
-<circle class="h" cx="765.5" cy="74.3" r="8.8" fill="url(#halo)" style="animation-delay:-3.79s;animation-duration:1.83s"/>
-<circle class="h" cx="765.1" cy="96.0" r="12" fill="url(#halo)" style="animation-delay:-3.51s;animation-duration:3.76s"/>
-<circle class="h" cx="765.3" cy="118.1" r="15.2" fill="url(#halo)" style="animation-delay:-3.60s;animation-duration:4.11s"/>
-<circle class="h" cx="774.7" cy="21.9" r="12" fill="url(#halo)" style="animation-delay:-0.41s;animation-duration:2.20s"/>
-<circle class="h" cx="774.8" cy="43.9" r="15.2" fill="url(#halo)" style="animation-delay:-0.19s;animation-duration:2.07s"/>
-<circle class="h" cx="774.6" cy="65.8" r="12" fill="url(#halo)" style="animation-delay:-0.23s;animation-duration:4.19s"/>
-<circle class="h" cx="774.6" cy="87.8" r="12" fill="url(#halo)" style="animation-delay:-0.26s;animation-duration:1.80s"/>
-<circle class="h" cx="774.4" cy="109.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.16s;animation-duration:2.05s"/>
-<circle class="h" cx="774.5" cy="131.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.44s;animation-duration:1.92s"/>
-<circle class="h" cx="790.7" cy="43.9" r="8.8" fill="url(#halo)" style="animation-delay:-0.16s;animation-duration:2.05s"/>
-<circle class="h" cx="795.4" cy="71.8" r="12" fill="url(#halo)" style="animation-delay:-2.53s;animation-duration:3.17s"/>
-<circle class="h" cx="795.1" cy="93.4" r="15.2" fill="url(#halo)" style="animation-delay:-2.75s;animation-duration:3.60s"/>
-<circle class="h" cx="811.5" cy="71.8" r="15.2" fill="url(#halo)" style="animation-delay:-2.81s;animation-duration:3.64s"/>
-<circle class="h" cx="811.4" cy="93.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.78s;animation-duration:3.62s"/>
-<circle class="h" cx="811.1" cy="115.4" r="12" fill="url(#halo)" style="animation-delay:-2.50s;animation-duration:3.45s"/>
-<circle class="h" cx="807.9" cy="133.4" r="12" fill="url(#halo)" style="animation-delay:-1.04s;animation-duration:2.57s"/>
-<circle class="h" cx="807.8" cy="155.2" r="8.8" fill="url(#halo)" style="animation-delay:-1.07s;animation-duration:2.29s"/>
-<circle class="h" cx="824.0" cy="89.5" r="15.2" fill="url(#halo)" style="animation-delay:-1.07s;animation-duration:2.59s"/>
-<circle class="h" cx="823.8" cy="111.2" r="15.2" fill="url(#halo)" style="animation-delay:-1.10s;animation-duration:2.31s"/>
-<circle class="h" cx="823.9" cy="155.4" r="15.2" fill="url(#halo)" style="animation-delay:-0.79s;animation-duration:2.12s"/>
-<circle class="h" cx="839.8" cy="23.2" r="8.8" fill="url(#halo)" style="animation-delay:-0.82s;animation-duration:2.44s"/>
-<circle class="h" cx="844.5" cy="51.2" r="15.2" fill="url(#halo)" style="animation-delay:-3.06s;animation-duration:3.79s"/>
-<circle class="h" cx="843.5" cy="71.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.79s;animation-duration:3.32s"/>
-<circle class="h" cx="843.1" cy="93.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.51s;animation-duration:3.16s"/>
-<circle class="h" cx="843.0" cy="137.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.45s;animation-duration:3.42s"/>
-<circle class="h" cx="843.2" cy="159.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.54s;animation-duration:3.17s"/>
-<circle class="h" cx="859.1" cy="49.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.73s;animation-duration:3.29s"/>
-<circle class="s" cx="166.3" cy="153.4" r="1.6" fill="#b91c1c" style="animation-delay:-0.19s;animation-duration:4.17s"/>
-<circle class="s" cx="190.0" cy="30.9" r="1.6" fill="#b91c1c" style="animation-delay:-3.91s;animation-duration:4.00s"/>
-<circle class="s" cx="182.1" cy="65.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.22s;animation-duration:2.08s"/>
-<circle class="s" cx="182.0" cy="87.1" r="1.6" fill="#b91c1c" style="animation-delay:-3.94s;animation-duration:4.02s"/>
-<circle class="s" cx="186.8" cy="159.1" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
-<circle class="s" cx="230.9" cy="44.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.32s"/>
-<circle class="s" cx="234.6" cy="70.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.12s;animation-duration:2.92s"/>
-<circle class="s" cx="283.5" cy="71.9" r="1.6" fill="#b91c1c" style="animation-delay:-2.70s;animation-duration:3.27s"/>
-<circle class="s" cx="282.3" cy="92.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.19s;animation-duration:3.27s"/>
-<circle class="s" cx="298.3" cy="114.4" r="1.6" fill="#b91c1c" style="animation-delay:-1.94s;animation-duration:2.81s"/>
-<circle class="s" cx="310.7" cy="66.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.18s;animation-duration:2.06s"/>
-<circle class="s" cx="310.9" cy="88.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.28s;animation-duration:1.82s"/>
-<circle class="s" cx="310.6" cy="109.8" r="1.6" fill="#b91c1c" style="animation-delay:-0.50s;animation-duration:2.25s"/>
-<circle class="s" cx="310.5" cy="153.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.18s;animation-duration:2.06s"/>
-<circle class="s" cx="326.7" cy="21.8" r="1.6" fill="#b91c1c" style="animation-delay:-0.28s;animation-duration:1.82s"/>
-<circle class="s" cx="328.9" cy="46.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.38s;animation-duration:2.48s"/>
-<circle class="s" cx="328.8" cy="90.4" r="3" fill="#ff4d4d" style="animation-delay:-1.57s;animation-duration:2.59s"/>
-<circle class="s" cx="345.0" cy="24.7" r="1.6" fill="#b91c1c" style="animation-delay:-1.32s;animation-duration:2.74s"/>
-<circle class="s" cx="344.8" cy="46.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.35s;animation-duration:2.46s"/>
-<circle class="s" cx="344.9" cy="68.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.63s;animation-duration:2.93s"/>
-<circle class="s" cx="344.7" cy="90.4" r="1.6" fill="#b91c1c" style="animation-delay:-1.54s;animation-duration:2.57s"/>
-<circle class="s" cx="361.9" cy="113.8" r="1.6" fill="#b91c1c" style="animation-delay:-1.86s;animation-duration:2.77s"/>
-<circle class="s" cx="362.0" cy="136.1" r="2.2" fill="#dc2626" style="animation-delay:-2.08s;animation-duration:3.20s"/>
-<circle class="s" cx="362.2" cy="158.2" r="1.6" fill="#b91c1c" style="animation-delay:-2.17s;animation-duration:2.95s"/>
-<circle class="s" cx="381.5" cy="30.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.81s;animation-duration:1.84s"/>
-<circle class="s" cx="381.3" cy="52.2" r="2.2" fill="#dc2626" style="animation-delay:-3.84s;animation-duration:3.95s"/>
-<circle class="s" cx="381.6" cy="74.5" r="2.2" fill="#dc2626" style="animation-delay:-3.62s;animation-duration:4.12s"/>
-<circle class="s" cx="381.4" cy="96.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.53s;animation-duration:3.77s"/>
-<circle class="s" cx="408.9" cy="68.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.49s;animation-duration:2.54s"/>
-<circle class="s" cx="438.8" cy="88.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.45s;animation-duration:2.22s"/>
-<circle class="s" cx="438.5" cy="109.6" r="2.2" fill="#dc2626" style="animation-delay:-0.17s;animation-duration:2.05s"/>
-<circle class="s" cx="438.4" cy="131.5" r="2.2" fill="#dc2626" style="animation-delay:-0.39s;animation-duration:2.18s"/>
-<circle class="s" cx="438.6" cy="153.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.49s;animation-duration:1.94s"/>
-<circle class="s" cx="454.5" cy="21.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.45s;animation-duration:1.92s"/>
-<circle class="s" cx="454.7" cy="43.9" r="2.2" fill="#dc2626" style="animation-delay:-0.42s;animation-duration:2.20s"/>
-<circle class="s" cx="454.7" cy="65.9" r="3" fill="#ff4d4d" style="animation-delay:-0.14s;animation-duration:4.14s"/>
-<circle class="s" cx="454.8" cy="88.0" r="2.2" fill="#dc2626" style="animation-delay:-0.24s;animation-duration:2.09s"/>
-<circle class="s" cx="454.8" cy="110.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.20s;animation-duration:4.17s"/>
-<circle class="s" cx="454.5" cy="131.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.42s;animation-duration:2.20s"/>
-<circle class="s" cx="459.3" cy="159.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
-<circle class="s" cx="475.5" cy="49.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.79s;animation-duration:3.32s"/>
-<circle class="s" cx="475.3" cy="71.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.69s;animation-duration:3.57s"/>
-<circle class="s" cx="475.1" cy="93.3" r="1.6" fill="#b91c1c" style="animation-delay:-2.73s;animation-duration:3.29s"/>
-<circle class="s" cx="475.4" cy="115.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.51s;animation-duration:3.45s"/>
-<circle class="s" cx="491.1" cy="49.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.76s;animation-duration:3.61s"/>
-<circle class="s" cx="487.1" cy="154.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.39s;animation-duration:2.18s"/>
-<circle class="s" cx="502.8" cy="22.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.01s"/>
-<circle class="s" cx="503.1" cy="110.3" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.01s"/>
-<circle class="s" cx="506.4" cy="136.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.37s;animation-duration:3.07s"/>
-<circle class="s" cx="506.2" cy="158.3" r="1.6" fill="#b91c1c" style="animation-delay:-2.27s;animation-duration:3.31s"/>
-<circle class="s" cx="522.2" cy="26.3" r="2.2" fill="#dc2626" style="animation-delay:-2.05s;animation-duration:3.18s"/>
-<circle class="s" cx="522.5" cy="48.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.33s;animation-duration:3.35s"/>
-<circle class="s" cx="522.4" cy="92.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.02s;animation-duration:2.86s"/>
-<circle class="s" cx="536.4" cy="155.9" r="1.6" fill="#b91c1c" style="animation-delay:-1.26s;animation-duration:2.40s"/>
-<circle class="s" cx="567.6" cy="22.9" r="1.6" fill="#b91c1c" style="animation-delay:-0.85s;animation-duration:2.16s"/>
-<circle class="s" cx="622.0" cy="75.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.17s;animation-duration:4.15s"/>
-<circle class="s" cx="650.1" cy="114.1" r="1.6" fill="#b91c1c" style="animation-delay:-2.01s;animation-duration:2.86s"/>
-<circle class="s" cx="650.5" cy="136.6" r="2.2" fill="#dc2626" style="animation-delay:-2.29s;animation-duration:3.03s"/>
-<circle class="s" cx="666.2" cy="70.3" r="2.2" fill="#dc2626" style="animation-delay:-2.29s;animation-duration:3.33s"/>
-<circle class="s" cx="666.5" cy="92.6" r="2.2" fill="#dc2626" style="animation-delay:-2.07s;animation-duration:2.89s"/>
-<circle class="s" cx="666.3" cy="114.5" r="2.2" fill="#dc2626" style="animation-delay:-1.98s;animation-duration:3.14s"/>
-<circle class="s" cx="666.1" cy="136.1" r="2.2" fill="#dc2626" style="animation-delay:-2.26s;animation-duration:3.01s"/>
-<circle class="s" cx="685.8" cy="52.7" r="1.6" fill="#b91c1c" style="animation-delay:-3.96s;animation-duration:1.93s"/>
-<circle class="s" cx="685.9" cy="96.9" r="3" fill="#ff4d4d" style="animation-delay:-3.77s;animation-duration:1.81s"/>
-<circle class="s" cx="685.9" cy="118.9" r="3.8" fill="#ffe3d6" style="animation-delay:-3.99s;animation-duration:1.94s"/>
-<circle class="s" cx="685.5" cy="140.4" r="2.2" fill="#dc2626" style="animation-delay:-3.71s;animation-duration:4.17s"/>
-<circle class="s" cx="701.7" cy="30.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.02s;animation-duration:4.06s"/>
-<circle class="s" cx="701.6" cy="52.5" r="3" fill="#ff4d4d" style="animation-delay:-3.74s;animation-duration:4.19s"/>
-<circle class="s" cx="701.8" cy="74.7" r="1.6" fill="#b91c1c" style="animation-delay:-3.71s;animation-duration:3.87s"/>
-<circle class="s" cx="697.1" cy="90.8" r="2.2" fill="#dc2626" style="animation-delay:-1.46s;animation-duration:2.83s"/>
-<circle class="s" cx="700.3" cy="116.8" r="3" fill="#ff4d4d" style="animation-delay:-3.20s;animation-duration:3.87s"/>
-<circle class="s" cx="700.2" cy="138.8" r="2.2" fill="#dc2626" style="animation-delay:-2.92s;animation-duration:3.40s"/>
-<circle class="s" cx="700.4" cy="161.0" r="1.6" fill="#b91c1c" style="animation-delay:-3.02s;animation-duration:3.76s"/>
-<circle class="s" cx="716.3" cy="29.0" r="2.2" fill="#dc2626" style="animation-delay:-3.23s;animation-duration:3.89s"/>
-<circle class="s" cx="716.0" cy="50.5" r="2.2" fill="#dc2626" style="animation-delay:-2.95s;animation-duration:3.72s"/>
-<circle class="s" cx="716.1" cy="116.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.98s;animation-duration:3.74s"/>
-<circle class="s" cx="727.5" cy="154.9" r="1.6" fill="#b91c1c" style="animation-delay:-0.68s;animation-duration:2.36s"/>
-<circle class="s" cx="749.1" cy="74.0" r="1.6" fill="#b91c1c" style="animation-delay:-3.76s;animation-duration:1.81s"/>
-<circle class="s" cx="749.3" cy="96.1" r="3" fill="#ff4d4d" style="animation-delay:-3.85s;animation-duration:3.96s"/>
-<circle class="s" cx="749.5" cy="118.4" r="3.8" fill="#ffe3d6" style="animation-delay:-3.82s;animation-duration:1.84s"/>
-<circle class="s" cx="749.2" cy="140.0" r="2.2" fill="#dc2626" style="animation-delay:-3.54s;animation-duration:4.08s"/>
-<circle class="s" cx="749.4" cy="162.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.51s;animation-duration:3.76s"/>
-<circle class="s" cx="765.6" cy="30.4" r="1.6" fill="#b91c1c" style="animation-delay:-3.60s;animation-duration:4.11s"/>
-<circle class="s" cx="765.3" cy="52.1" r="3" fill="#ff4d4d" style="animation-delay:-3.82s;animation-duration:3.94s"/>
-<circle class="s" cx="765.5" cy="74.3" r="2.2" fill="#dc2626" style="animation-delay:-3.79s;animation-duration:1.83s"/>
-<circle class="s" cx="765.1" cy="96.0" r="3" fill="#ff4d4d" style="animation-delay:-3.51s;animation-duration:3.76s"/>
-<circle class="s" cx="765.3" cy="118.1" r="3.8" fill="#ffe3d6" style="animation-delay:-3.60s;animation-duration:4.11s"/>
-<circle class="s" cx="760.6" cy="134.3" r="1.6" fill="#b91c1c" style="animation-delay:-1.26s;animation-duration:2.40s"/>
-<circle class="s" cx="761.0" cy="156.7" r="1.6" fill="#b91c1c" style="animation-delay:-1.54s;animation-duration:2.57s"/>
-<circle class="s" cx="774.7" cy="21.9" r="3" fill="#ff4d4d" style="animation-delay:-0.41s;animation-duration:2.20s"/>
-<circle class="s" cx="774.8" cy="43.9" r="3.8" fill="#ffe3d6" style="animation-delay:-0.19s;animation-duration:2.07s"/>
-<circle class="s" cx="774.6" cy="65.8" r="3" fill="#ff4d4d" style="animation-delay:-0.23s;animation-duration:4.19s"/>
-<circle class="s" cx="774.6" cy="87.8" r="3" fill="#ff4d4d" style="animation-delay:-0.26s;animation-duration:1.80s"/>
-<circle class="s" cx="774.4" cy="109.6" r="2.2" fill="#dc2626" style="animation-delay:-0.16s;animation-duration:2.05s"/>
-<circle class="s" cx="774.5" cy="131.6" r="2.2" fill="#dc2626" style="animation-delay:-0.44s;animation-duration:1.92s"/>
-<circle class="s" cx="774.8" cy="154.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.23s;animation-duration:2.09s"/>
-<circle class="s" cx="790.9" cy="22.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.26s;animation-duration:1.80s"/>
-<circle class="s" cx="790.7" cy="43.9" r="2.2" fill="#dc2626" style="animation-delay:-0.16s;animation-duration:2.05s"/>
-<circle class="s" cx="795.4" cy="71.8" r="3" fill="#ff4d4d" style="animation-delay:-2.53s;animation-duration:3.17s"/>
-<circle class="s" cx="795.1" cy="93.4" r="3.8" fill="#ffe3d6" style="animation-delay:-2.75s;animation-duration:3.60s"/>
-<circle class="s" cx="795.1" cy="115.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.47s;animation-duration:3.13s"/>
-<circle class="s" cx="795.2" cy="137.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.56s;animation-duration:3.49s"/>
-<circle class="s" cx="795.2" cy="159.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.53s;animation-duration:3.47s"/>
-<circle class="s" cx="811.3" cy="49.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.72s;animation-duration:3.28s"/>
-<circle class="s" cx="811.5" cy="71.8" r="3.8" fill="#ffe3d6" style="animation-delay:-2.81s;animation-duration:3.64s"/>
-<circle class="s" cx="811.4" cy="93.8" r="2.2" fill="#dc2626" style="animation-delay:-2.78s;animation-duration:3.62s"/>
-<circle class="s" cx="811.1" cy="115.4" r="3" fill="#ff4d4d" style="animation-delay:-2.50s;animation-duration:3.45s"/>
-<circle class="s" cx="807.9" cy="133.4" r="3" fill="#ff4d4d" style="animation-delay:-1.04s;animation-duration:2.57s"/>
-<circle class="s" cx="807.8" cy="155.2" r="2.2" fill="#dc2626" style="animation-delay:-1.07s;animation-duration:2.29s"/>
-<circle class="s" cx="824.1" cy="23.6" r="1.6" fill="#b91c1c" style="animation-delay:-0.85s;animation-duration:2.46s"/>
-<circle class="s" cx="823.7" cy="67.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.79s;animation-duration:2.42s"/>
-<circle class="s" cx="824.0" cy="89.5" r="3.8" fill="#ffe3d6" style="animation-delay:-1.07s;animation-duration:2.59s"/>
-<circle class="s" cx="823.8" cy="111.2" r="3.8" fill="#ffe3d6" style="animation-delay:-1.10s;animation-duration:2.31s"/>
-<circle class="s" cx="823.6" cy="133.1" r="1.6" fill="#b91c1c" style="animation-delay:-1.00s;animation-duration:2.55s"/>
-<circle class="s" cx="823.9" cy="155.4" r="3.8" fill="#ffe3d6" style="animation-delay:-0.79s;animation-duration:2.12s"/>
-<circle class="s" cx="839.8" cy="23.2" r="2.2" fill="#dc2626" style="animation-delay:-0.82s;animation-duration:2.44s"/>
-<circle class="s" cx="844.5" cy="51.2" r="3.8" fill="#ffe3d6" style="animation-delay:-3.06s;animation-duration:3.79s"/>
-<circle class="s" cx="843.5" cy="71.8" r="2.2" fill="#dc2626" style="animation-delay:-2.79s;animation-duration:3.32s"/>
-<circle class="s" cx="843.1" cy="93.5" r="2.2" fill="#dc2626" style="animation-delay:-2.51s;animation-duration:3.16s"/>
-<circle class="s" cx="843.3" cy="115.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
-<circle class="s" cx="843.0" cy="137.3" r="2.2" fill="#dc2626" style="animation-delay:-2.45s;animation-duration:3.42s"/>
-<circle class="s" cx="843.2" cy="159.5" r="2.2" fill="#dc2626" style="animation-delay:-2.54s;animation-duration:3.17s"/>
-<circle class="s" cx="859.4" cy="27.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.51s;animation-duration:3.46s"/>
-<circle class="s" cx="859.1" cy="49.3" r="2.2" fill="#dc2626" style="animation-delay:-2.73s;animation-duration:3.29s"/>
-<circle class="s" cx="859.3" cy="71.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.45s;animation-duration:3.42s"/>
-<circle class="s" cx="859.5" cy="93.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.54s;animation-duration:3.17s"/>
-<circle class="s" cx="854.5" cy="131.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.21s;animation-duration:2.07s"/>
-<circle class="s" cx="854.8" cy="154.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.49s;animation-duration:2.24s"/>
+<circle class="d" cx="795.4" cy="27.7" r=".7"/>
+<circle class="d" cx="807.9" cy="45.4" r=".7"/>
+<circle class="d" cx="838.7" cy="109.9" r=".7"/>
+<circle class="d" cx="854.7" cy="21.9" r=".7"/>
+<path class="l" pathLength="1" style="animation-delay:0.00s" d="M150.3 153.4L174.0 30.9L166.1 65.1L166.0 87.1L170.8 159.1"/>
+<path class="l" pathLength="1" style="animation-delay:0.35s" d="M214.9 44.0L218.6 70.7"/>
+<path class="l" pathLength="1" style="animation-delay:0.70s" d="M267.5 71.9L266.3 92.4"/>
+<path class="l" pathLength="1" style="animation-delay:1.05s" d="M294.7 66.0L294.9 88.1L294.6 109.8L294.5 153.7L310.7 21.8L312.9 46.6L312.8 90.4"/>
+<path class="l" pathLength="1" style="animation-delay:1.40s" d="M329.0 24.7L328.8 46.6L328.9 68.6L328.7 90.4"/>
+<path class="l" pathLength="1" style="animation-delay:1.75s" d="M345.9 113.8L346.0 136.1L346.2 158.2L365.5 30.3L365.3 52.2L365.6 74.5L365.4 96.3"/>
+<path class="l" pathLength="1" style="animation-delay:2.10s" d="M422.8 88.0L422.5 109.6L422.4 131.5L422.6 153.7L438.5 21.7L438.7 43.9L438.7 65.9L438.8 88.0L438.8 110.0L438.5 131.5L443.3 159.6L459.5 49.8L459.3 71.6L459.1 93.3L459.4 115.8"/>
+<path class="l" pathLength="1" style="animation-delay:2.45s" d="M471.1 154.5L486.8 22.0"/>
+<path class="l" pathLength="1" style="animation-delay:2.80s" d="M487.1 110.3L490.4 136.4L490.2 158.3L506.2 26.3L506.5 48.7L506.4 92.6"/>
+<path class="l" pathLength="1" style="animation-delay:3.15s" d="M634.1 114.1L634.5 136.6"/>
+<path class="l" pathLength="1" style="animation-delay:3.50s" d="M650.2 70.3L650.5 92.6L650.3 114.5L650.1 136.1L669.8 52.7L669.9 96.9L669.9 118.9L669.5 140.4L685.7 30.5L685.6 52.5L685.8 74.7L681.1 90.8L684.3 116.8L684.2 138.8L684.4 161.0L700.3 29.0L700.0 50.5L700.1 116.7"/>
+<path class="l" pathLength="1" style="animation-delay:3.85s" d="M711.5 154.9L733.1 74.0L733.3 96.1L733.5 118.4L733.2 140.0L733.4 162.3L749.6 30.4L749.3 52.1L749.5 74.3L749.1 96.0L749.3 118.1L744.6 134.3L745.0 156.7L758.7 21.9L758.8 43.9L758.6 65.8L758.6 87.8L758.4 109.6L758.5 131.6L758.8 154.1L774.9 22.1L774.7 43.9L779.4 71.8L779.1 93.4L779.1 115.4L779.2 137.5L779.2 159.5L795.3 49.7L795.5 71.8L795.4 93.8L795.1 115.4L791.9 133.4L791.8 155.2L808.1 23.6L807.7 67.1L808.0 89.5L807.8 111.2L807.6 133.1L807.9 155.4L823.8 23.2L828.5 51.2L827.5 71.8L827.1 93.5L827.3 115.6L827.0 137.3L827.2 159.5L843.4 27.8L843.1 49.3L843.3 71.6L843.5 93.8L838.5 131.7L838.8 154.0"/>
+<circle class="h" cx="312.8" cy="90.4" r="12" fill="url(#halo)" style="animation-delay:-1.57s;animation-duration:2.59s"/>
+<circle class="h" cx="346.0" cy="136.1" r="8.8" fill="url(#halo)" style="animation-delay:-2.08s;animation-duration:3.20s"/>
+<circle class="h" cx="365.3" cy="52.2" r="8.8" fill="url(#halo)" style="animation-delay:-3.84s;animation-duration:3.95s"/>
+<circle class="h" cx="365.6" cy="74.5" r="8.8" fill="url(#halo)" style="animation-delay:-3.62s;animation-duration:4.12s"/>
+<circle class="h" cx="422.5" cy="109.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.17s;animation-duration:2.05s"/>
+<circle class="h" cx="422.4" cy="131.5" r="8.8" fill="url(#halo)" style="animation-delay:-0.39s;animation-duration:2.18s"/>
+<circle class="h" cx="438.7" cy="43.9" r="8.8" fill="url(#halo)" style="animation-delay:-0.42s;animation-duration:2.20s"/>
+<circle class="h" cx="438.7" cy="65.9" r="12" fill="url(#halo)" style="animation-delay:-0.14s;animation-duration:4.14s"/>
+<circle class="h" cx="438.8" cy="88.0" r="8.8" fill="url(#halo)" style="animation-delay:-0.24s;animation-duration:2.09s"/>
+<circle class="h" cx="506.2" cy="26.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.05s;animation-duration:3.18s"/>
+<circle class="h" cx="634.5" cy="136.6" r="8.8" fill="url(#halo)" style="animation-delay:-2.29s;animation-duration:3.03s"/>
+<circle class="h" cx="650.2" cy="70.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.29s;animation-duration:3.33s"/>
+<circle class="h" cx="650.5" cy="92.6" r="8.8" fill="url(#halo)" style="animation-delay:-2.07s;animation-duration:2.89s"/>
+<circle class="h" cx="650.3" cy="114.5" r="8.8" fill="url(#halo)" style="animation-delay:-1.98s;animation-duration:3.14s"/>
+<circle class="h" cx="650.1" cy="136.1" r="8.8" fill="url(#halo)" style="animation-delay:-2.26s;animation-duration:3.01s"/>
+<circle class="h" cx="669.9" cy="96.9" r="12" fill="url(#halo)" style="animation-delay:-3.77s;animation-duration:1.81s"/>
+<circle class="h" cx="669.9" cy="118.9" r="15.2" fill="url(#halo)" style="animation-delay:-3.99s;animation-duration:1.94s"/>
+<circle class="h" cx="669.5" cy="140.4" r="8.8" fill="url(#halo)" style="animation-delay:-3.71s;animation-duration:4.17s"/>
+<circle class="h" cx="685.6" cy="52.5" r="12" fill="url(#halo)" style="animation-delay:-3.74s;animation-duration:4.19s"/>
+<circle class="h" cx="681.1" cy="90.8" r="8.8" fill="url(#halo)" style="animation-delay:-1.46s;animation-duration:2.83s"/>
+<circle class="h" cx="684.3" cy="116.8" r="12" fill="url(#halo)" style="animation-delay:-3.20s;animation-duration:3.87s"/>
+<circle class="h" cx="684.2" cy="138.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.92s;animation-duration:3.40s"/>
+<circle class="h" cx="700.3" cy="29.0" r="8.8" fill="url(#halo)" style="animation-delay:-3.23s;animation-duration:3.89s"/>
+<circle class="h" cx="700.0" cy="50.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.95s;animation-duration:3.72s"/>
+<circle class="h" cx="733.3" cy="96.1" r="12" fill="url(#halo)" style="animation-delay:-3.85s;animation-duration:3.96s"/>
+<circle class="h" cx="733.5" cy="118.4" r="15.2" fill="url(#halo)" style="animation-delay:-3.82s;animation-duration:1.84s"/>
+<circle class="h" cx="733.2" cy="140.0" r="8.8" fill="url(#halo)" style="animation-delay:-3.54s;animation-duration:4.08s"/>
+<circle class="h" cx="749.3" cy="52.1" r="12" fill="url(#halo)" style="animation-delay:-3.82s;animation-duration:3.94s"/>
+<circle class="h" cx="749.5" cy="74.3" r="8.8" fill="url(#halo)" style="animation-delay:-3.79s;animation-duration:1.83s"/>
+<circle class="h" cx="749.1" cy="96.0" r="12" fill="url(#halo)" style="animation-delay:-3.51s;animation-duration:3.76s"/>
+<circle class="h" cx="749.3" cy="118.1" r="15.2" fill="url(#halo)" style="animation-delay:-3.60s;animation-duration:4.11s"/>
+<circle class="h" cx="758.7" cy="21.9" r="12" fill="url(#halo)" style="animation-delay:-0.41s;animation-duration:2.20s"/>
+<circle class="h" cx="758.8" cy="43.9" r="15.2" fill="url(#halo)" style="animation-delay:-0.19s;animation-duration:2.07s"/>
+<circle class="h" cx="758.6" cy="65.8" r="12" fill="url(#halo)" style="animation-delay:-0.23s;animation-duration:4.19s"/>
+<circle class="h" cx="758.6" cy="87.8" r="12" fill="url(#halo)" style="animation-delay:-0.26s;animation-duration:1.80s"/>
+<circle class="h" cx="758.4" cy="109.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.16s;animation-duration:2.05s"/>
+<circle class="h" cx="758.5" cy="131.6" r="8.8" fill="url(#halo)" style="animation-delay:-0.44s;animation-duration:1.92s"/>
+<circle class="h" cx="774.7" cy="43.9" r="8.8" fill="url(#halo)" style="animation-delay:-0.16s;animation-duration:2.05s"/>
+<circle class="h" cx="779.4" cy="71.8" r="12" fill="url(#halo)" style="animation-delay:-2.53s;animation-duration:3.17s"/>
+<circle class="h" cx="779.1" cy="93.4" r="15.2" fill="url(#halo)" style="animation-delay:-2.75s;animation-duration:3.60s"/>
+<circle class="h" cx="795.5" cy="71.8" r="15.2" fill="url(#halo)" style="animation-delay:-2.81s;animation-duration:3.64s"/>
+<circle class="h" cx="795.4" cy="93.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.78s;animation-duration:3.62s"/>
+<circle class="h" cx="795.1" cy="115.4" r="12" fill="url(#halo)" style="animation-delay:-2.50s;animation-duration:3.45s"/>
+<circle class="h" cx="791.9" cy="133.4" r="12" fill="url(#halo)" style="animation-delay:-1.04s;animation-duration:2.57s"/>
+<circle class="h" cx="791.8" cy="155.2" r="8.8" fill="url(#halo)" style="animation-delay:-1.07s;animation-duration:2.29s"/>
+<circle class="h" cx="808.0" cy="89.5" r="15.2" fill="url(#halo)" style="animation-delay:-1.07s;animation-duration:2.59s"/>
+<circle class="h" cx="807.8" cy="111.2" r="15.2" fill="url(#halo)" style="animation-delay:-1.10s;animation-duration:2.31s"/>
+<circle class="h" cx="807.9" cy="155.4" r="15.2" fill="url(#halo)" style="animation-delay:-0.79s;animation-duration:2.12s"/>
+<circle class="h" cx="823.8" cy="23.2" r="8.8" fill="url(#halo)" style="animation-delay:-0.82s;animation-duration:2.44s"/>
+<circle class="h" cx="828.5" cy="51.2" r="15.2" fill="url(#halo)" style="animation-delay:-3.06s;animation-duration:3.79s"/>
+<circle class="h" cx="827.5" cy="71.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.79s;animation-duration:3.32s"/>
+<circle class="h" cx="827.1" cy="93.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.51s;animation-duration:3.16s"/>
+<circle class="h" cx="827.0" cy="137.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.45s;animation-duration:3.42s"/>
+<circle class="h" cx="827.2" cy="159.5" r="8.8" fill="url(#halo)" style="animation-delay:-2.54s;animation-duration:3.17s"/>
+<circle class="h" cx="843.1" cy="49.3" r="8.8" fill="url(#halo)" style="animation-delay:-2.73s;animation-duration:3.29s"/>
+<circle class="s" cx="150.3" cy="153.4" r="1.6" fill="#b91c1c" style="animation-delay:-0.19s;animation-duration:4.17s"/>
+<circle class="s" cx="174.0" cy="30.9" r="1.6" fill="#b91c1c" style="animation-delay:-3.91s;animation-duration:4.00s"/>
+<circle class="s" cx="166.1" cy="65.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.22s;animation-duration:2.08s"/>
+<circle class="s" cx="166.0" cy="87.1" r="1.6" fill="#b91c1c" style="animation-delay:-3.94s;animation-duration:4.02s"/>
+<circle class="s" cx="170.8" cy="159.1" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
+<circle class="s" cx="214.9" cy="44.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.32s"/>
+<circle class="s" cx="218.6" cy="70.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.12s;animation-duration:2.92s"/>
+<circle class="s" cx="267.5" cy="71.9" r="1.6" fill="#b91c1c" style="animation-delay:-2.70s;animation-duration:3.27s"/>
+<circle class="s" cx="266.3" cy="92.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.19s;animation-duration:3.27s"/>
+<circle class="s" cx="282.3" cy="114.4" r="1.6" fill="#b91c1c" style="animation-delay:-1.94s;animation-duration:2.81s"/>
+<circle class="s" cx="294.7" cy="66.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.18s;animation-duration:2.06s"/>
+<circle class="s" cx="294.9" cy="88.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.28s;animation-duration:1.82s"/>
+<circle class="s" cx="294.6" cy="109.8" r="1.6" fill="#b91c1c" style="animation-delay:-0.50s;animation-duration:2.25s"/>
+<circle class="s" cx="294.5" cy="153.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.18s;animation-duration:2.06s"/>
+<circle class="s" cx="310.7" cy="21.8" r="1.6" fill="#b91c1c" style="animation-delay:-0.28s;animation-duration:1.82s"/>
+<circle class="s" cx="312.9" cy="46.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.38s;animation-duration:2.48s"/>
+<circle class="s" cx="312.8" cy="90.4" r="3" fill="#ff4d4d" style="animation-delay:-1.57s;animation-duration:2.59s"/>
+<circle class="s" cx="329.0" cy="24.7" r="1.6" fill="#b91c1c" style="animation-delay:-1.32s;animation-duration:2.74s"/>
+<circle class="s" cx="328.8" cy="46.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.35s;animation-duration:2.46s"/>
+<circle class="s" cx="328.9" cy="68.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.63s;animation-duration:2.93s"/>
+<circle class="s" cx="328.7" cy="90.4" r="1.6" fill="#b91c1c" style="animation-delay:-1.54s;animation-duration:2.57s"/>
+<circle class="s" cx="345.9" cy="113.8" r="1.6" fill="#b91c1c" style="animation-delay:-1.86s;animation-duration:2.77s"/>
+<circle class="s" cx="346.0" cy="136.1" r="2.2" fill="#dc2626" style="animation-delay:-2.08s;animation-duration:3.20s"/>
+<circle class="s" cx="346.2" cy="158.2" r="1.6" fill="#b91c1c" style="animation-delay:-2.17s;animation-duration:2.95s"/>
+<circle class="s" cx="365.5" cy="30.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.81s;animation-duration:1.84s"/>
+<circle class="s" cx="365.3" cy="52.2" r="2.2" fill="#dc2626" style="animation-delay:-3.84s;animation-duration:3.95s"/>
+<circle class="s" cx="365.6" cy="74.5" r="2.2" fill="#dc2626" style="animation-delay:-3.62s;animation-duration:4.12s"/>
+<circle class="s" cx="365.4" cy="96.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.53s;animation-duration:3.77s"/>
+<circle class="s" cx="392.9" cy="68.6" r="1.6" fill="#b91c1c" style="animation-delay:-1.49s;animation-duration:2.54s"/>
+<circle class="s" cx="422.8" cy="88.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.45s;animation-duration:2.22s"/>
+<circle class="s" cx="422.5" cy="109.6" r="2.2" fill="#dc2626" style="animation-delay:-0.17s;animation-duration:2.05s"/>
+<circle class="s" cx="422.4" cy="131.5" r="2.2" fill="#dc2626" style="animation-delay:-0.39s;animation-duration:2.18s"/>
+<circle class="s" cx="422.6" cy="153.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.49s;animation-duration:1.94s"/>
+<circle class="s" cx="438.5" cy="21.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.45s;animation-duration:1.92s"/>
+<circle class="s" cx="438.7" cy="43.9" r="2.2" fill="#dc2626" style="animation-delay:-0.42s;animation-duration:2.20s"/>
+<circle class="s" cx="438.7" cy="65.9" r="3" fill="#ff4d4d" style="animation-delay:-0.14s;animation-duration:4.14s"/>
+<circle class="s" cx="438.8" cy="88.0" r="2.2" fill="#dc2626" style="animation-delay:-0.24s;animation-duration:2.09s"/>
+<circle class="s" cx="438.8" cy="110.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.20s;animation-duration:4.17s"/>
+<circle class="s" cx="438.5" cy="131.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.42s;animation-duration:2.20s"/>
+<circle class="s" cx="443.3" cy="159.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
+<circle class="s" cx="459.5" cy="49.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.79s;animation-duration:3.32s"/>
+<circle class="s" cx="459.3" cy="71.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.69s;animation-duration:3.57s"/>
+<circle class="s" cx="459.1" cy="93.3" r="1.6" fill="#b91c1c" style="animation-delay:-2.73s;animation-duration:3.29s"/>
+<circle class="s" cx="459.4" cy="115.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.51s;animation-duration:3.45s"/>
+<circle class="s" cx="475.1" cy="49.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.76s;animation-duration:3.61s"/>
+<circle class="s" cx="471.1" cy="154.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.39s;animation-duration:2.18s"/>
+<circle class="s" cx="486.8" cy="22.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.01s"/>
+<circle class="s" cx="487.1" cy="110.3" r="1.6" fill="#b91c1c" style="animation-delay:-0.61s;animation-duration:2.01s"/>
+<circle class="s" cx="490.4" cy="136.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.37s;animation-duration:3.07s"/>
+<circle class="s" cx="490.2" cy="158.3" r="1.6" fill="#b91c1c" style="animation-delay:-2.27s;animation-duration:3.31s"/>
+<circle class="s" cx="506.2" cy="26.3" r="2.2" fill="#dc2626" style="animation-delay:-2.05s;animation-duration:3.18s"/>
+<circle class="s" cx="506.5" cy="48.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.33s;animation-duration:3.35s"/>
+<circle class="s" cx="506.4" cy="92.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.02s;animation-duration:2.86s"/>
+<circle class="s" cx="520.4" cy="155.9" r="1.6" fill="#b91c1c" style="animation-delay:-1.26s;animation-duration:2.40s"/>
+<circle class="s" cx="551.6" cy="22.9" r="1.6" fill="#b91c1c" style="animation-delay:-0.85s;animation-duration:2.16s"/>
+<circle class="s" cx="606.0" cy="75.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.17s;animation-duration:4.15s"/>
+<circle class="s" cx="634.1" cy="114.1" r="1.6" fill="#b91c1c" style="animation-delay:-2.01s;animation-duration:2.86s"/>
+<circle class="s" cx="634.5" cy="136.6" r="2.2" fill="#dc2626" style="animation-delay:-2.29s;animation-duration:3.03s"/>
+<circle class="s" cx="650.2" cy="70.3" r="2.2" fill="#dc2626" style="animation-delay:-2.29s;animation-duration:3.33s"/>
+<circle class="s" cx="650.5" cy="92.6" r="2.2" fill="#dc2626" style="animation-delay:-2.07s;animation-duration:2.89s"/>
+<circle class="s" cx="650.3" cy="114.5" r="2.2" fill="#dc2626" style="animation-delay:-1.98s;animation-duration:3.14s"/>
+<circle class="s" cx="650.1" cy="136.1" r="2.2" fill="#dc2626" style="animation-delay:-2.26s;animation-duration:3.01s"/>
+<circle class="s" cx="669.8" cy="52.7" r="1.6" fill="#b91c1c" style="animation-delay:-3.96s;animation-duration:1.93s"/>
+<circle class="s" cx="669.9" cy="96.9" r="3" fill="#ff4d4d" style="animation-delay:-3.77s;animation-duration:1.81s"/>
+<circle class="s" cx="669.9" cy="118.9" r="3.8" fill="#ffe3d6" style="animation-delay:-3.99s;animation-duration:1.94s"/>
+<circle class="s" cx="669.5" cy="140.4" r="2.2" fill="#dc2626" style="animation-delay:-3.71s;animation-duration:4.17s"/>
+<circle class="s" cx="685.7" cy="30.5" r="1.6" fill="#b91c1c" style="animation-delay:-0.02s;animation-duration:4.06s"/>
+<circle class="s" cx="685.6" cy="52.5" r="3" fill="#ff4d4d" style="animation-delay:-3.74s;animation-duration:4.19s"/>
+<circle class="s" cx="685.8" cy="74.7" r="1.6" fill="#b91c1c" style="animation-delay:-3.71s;animation-duration:3.87s"/>
+<circle class="s" cx="681.1" cy="90.8" r="2.2" fill="#dc2626" style="animation-delay:-1.46s;animation-duration:2.83s"/>
+<circle class="s" cx="684.3" cy="116.8" r="3" fill="#ff4d4d" style="animation-delay:-3.20s;animation-duration:3.87s"/>
+<circle class="s" cx="684.2" cy="138.8" r="2.2" fill="#dc2626" style="animation-delay:-2.92s;animation-duration:3.40s"/>
+<circle class="s" cx="684.4" cy="161.0" r="1.6" fill="#b91c1c" style="animation-delay:-3.02s;animation-duration:3.76s"/>
+<circle class="s" cx="700.3" cy="29.0" r="2.2" fill="#dc2626" style="animation-delay:-3.23s;animation-duration:3.89s"/>
+<circle class="s" cx="700.0" cy="50.5" r="2.2" fill="#dc2626" style="animation-delay:-2.95s;animation-duration:3.72s"/>
+<circle class="s" cx="700.1" cy="116.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.98s;animation-duration:3.74s"/>
+<circle class="s" cx="711.5" cy="154.9" r="1.6" fill="#b91c1c" style="animation-delay:-0.68s;animation-duration:2.36s"/>
+<circle class="s" cx="733.1" cy="74.0" r="1.6" fill="#b91c1c" style="animation-delay:-3.76s;animation-duration:1.81s"/>
+<circle class="s" cx="733.3" cy="96.1" r="3" fill="#ff4d4d" style="animation-delay:-3.85s;animation-duration:3.96s"/>
+<circle class="s" cx="733.5" cy="118.4" r="3.8" fill="#ffe3d6" style="animation-delay:-3.82s;animation-duration:1.84s"/>
+<circle class="s" cx="733.2" cy="140.0" r="2.2" fill="#dc2626" style="animation-delay:-3.54s;animation-duration:4.08s"/>
+<circle class="s" cx="733.4" cy="162.3" r="1.6" fill="#b91c1c" style="animation-delay:-3.51s;animation-duration:3.76s"/>
+<circle class="s" cx="749.6" cy="30.4" r="1.6" fill="#b91c1c" style="animation-delay:-3.60s;animation-duration:4.11s"/>
+<circle class="s" cx="749.3" cy="52.1" r="3" fill="#ff4d4d" style="animation-delay:-3.82s;animation-duration:3.94s"/>
+<circle class="s" cx="749.5" cy="74.3" r="2.2" fill="#dc2626" style="animation-delay:-3.79s;animation-duration:1.83s"/>
+<circle class="s" cx="749.1" cy="96.0" r="3" fill="#ff4d4d" style="animation-delay:-3.51s;animation-duration:3.76s"/>
+<circle class="s" cx="749.3" cy="118.1" r="3.8" fill="#ffe3d6" style="animation-delay:-3.60s;animation-duration:4.11s"/>
+<circle class="s" cx="744.6" cy="134.3" r="1.6" fill="#b91c1c" style="animation-delay:-1.26s;animation-duration:2.40s"/>
+<circle class="s" cx="745.0" cy="156.7" r="1.6" fill="#b91c1c" style="animation-delay:-1.54s;animation-duration:2.57s"/>
+<circle class="s" cx="758.7" cy="21.9" r="3" fill="#ff4d4d" style="animation-delay:-0.41s;animation-duration:2.20s"/>
+<circle class="s" cx="758.8" cy="43.9" r="3.8" fill="#ffe3d6" style="animation-delay:-0.19s;animation-duration:2.07s"/>
+<circle class="s" cx="758.6" cy="65.8" r="3" fill="#ff4d4d" style="animation-delay:-0.23s;animation-duration:4.19s"/>
+<circle class="s" cx="758.6" cy="87.8" r="3" fill="#ff4d4d" style="animation-delay:-0.26s;animation-duration:1.80s"/>
+<circle class="s" cx="758.4" cy="109.6" r="2.2" fill="#dc2626" style="animation-delay:-0.16s;animation-duration:2.05s"/>
+<circle class="s" cx="758.5" cy="131.6" r="2.2" fill="#dc2626" style="animation-delay:-0.44s;animation-duration:1.92s"/>
+<circle class="s" cx="758.8" cy="154.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.23s;animation-duration:2.09s"/>
+<circle class="s" cx="774.9" cy="22.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.26s;animation-duration:1.80s"/>
+<circle class="s" cx="774.7" cy="43.9" r="2.2" fill="#dc2626" style="animation-delay:-0.16s;animation-duration:2.05s"/>
+<circle class="s" cx="779.4" cy="71.8" r="3" fill="#ff4d4d" style="animation-delay:-2.53s;animation-duration:3.17s"/>
+<circle class="s" cx="779.1" cy="93.4" r="3.8" fill="#ffe3d6" style="animation-delay:-2.75s;animation-duration:3.60s"/>
+<circle class="s" cx="779.1" cy="115.4" r="1.6" fill="#b91c1c" style="animation-delay:-2.47s;animation-duration:3.13s"/>
+<circle class="s" cx="779.2" cy="137.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.56s;animation-duration:3.49s"/>
+<circle class="s" cx="779.2" cy="159.5" r="1.6" fill="#b91c1c" style="animation-delay:-2.53s;animation-duration:3.47s"/>
+<circle class="s" cx="795.3" cy="49.7" r="1.6" fill="#b91c1c" style="animation-delay:-2.72s;animation-duration:3.28s"/>
+<circle class="s" cx="795.5" cy="71.8" r="3.8" fill="#ffe3d6" style="animation-delay:-2.81s;animation-duration:3.64s"/>
+<circle class="s" cx="795.4" cy="93.8" r="2.2" fill="#dc2626" style="animation-delay:-2.78s;animation-duration:3.62s"/>
+<circle class="s" cx="795.1" cy="115.4" r="3" fill="#ff4d4d" style="animation-delay:-2.50s;animation-duration:3.45s"/>
+<circle class="s" cx="791.9" cy="133.4" r="3" fill="#ff4d4d" style="animation-delay:-1.04s;animation-duration:2.57s"/>
+<circle class="s" cx="791.8" cy="155.2" r="2.2" fill="#dc2626" style="animation-delay:-1.07s;animation-duration:2.29s"/>
+<circle class="s" cx="808.1" cy="23.6" r="1.6" fill="#b91c1c" style="animation-delay:-0.85s;animation-duration:2.46s"/>
+<circle class="s" cx="807.7" cy="67.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.79s;animation-duration:2.42s"/>
+<circle class="s" cx="808.0" cy="89.5" r="3.8" fill="#ffe3d6" style="animation-delay:-1.07s;animation-duration:2.59s"/>
+<circle class="s" cx="807.8" cy="111.2" r="3.8" fill="#ffe3d6" style="animation-delay:-1.10s;animation-duration:2.31s"/>
+<circle class="s" cx="807.6" cy="133.1" r="1.6" fill="#b91c1c" style="animation-delay:-1.00s;animation-duration:2.55s"/>
+<circle class="s" cx="807.9" cy="155.4" r="3.8" fill="#ffe3d6" style="animation-delay:-0.79s;animation-duration:2.12s"/>
+<circle class="s" cx="823.8" cy="23.2" r="2.2" fill="#dc2626" style="animation-delay:-0.82s;animation-duration:2.44s"/>
+<circle class="s" cx="828.5" cy="51.2" r="3.8" fill="#ffe3d6" style="animation-delay:-3.06s;animation-duration:3.79s"/>
+<circle class="s" cx="827.5" cy="71.8" r="2.2" fill="#dc2626" style="animation-delay:-2.79s;animation-duration:3.32s"/>
+<circle class="s" cx="827.1" cy="93.5" r="2.2" fill="#dc2626" style="animation-delay:-2.51s;animation-duration:3.16s"/>
+<circle class="s" cx="827.3" cy="115.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.48s;animation-duration:3.44s"/>
+<circle class="s" cx="827.0" cy="137.3" r="2.2" fill="#dc2626" style="animation-delay:-2.45s;animation-duration:3.42s"/>
+<circle class="s" cx="827.2" cy="159.5" r="2.2" fill="#dc2626" style="animation-delay:-2.54s;animation-duration:3.17s"/>
+<circle class="s" cx="843.4" cy="27.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.51s;animation-duration:3.46s"/>
+<circle class="s" cx="843.1" cy="49.3" r="2.2" fill="#dc2626" style="animation-delay:-2.73s;animation-duration:3.29s"/>
+<circle class="s" cx="843.3" cy="71.6" r="1.6" fill="#b91c1c" style="animation-delay:-2.45s;animation-duration:3.42s"/>
+<circle class="s" cx="843.5" cy="93.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.54s;animation-duration:3.17s"/>
+<circle class="s" cx="838.5" cy="131.7" r="1.6" fill="#b91c1c" style="animation-delay:-0.21s;animation-duration:2.07s"/>
+<circle class="s" cx="838.8" cy="154.0" r="1.6" fill="#b91c1c" style="animation-delay:-0.49s;animation-duration:2.24s"/>
 <rect class="w" x="-140" y="0" width="140" height="214" fill="url(#sw)"/>
 <line class="m" x1="40" y1="6" x2="104" y2="42" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round" style="animation-duration:6.5s;animation-delay:-1s"/>
 <line class="m" x1="371" y1="0" x2="435" y2="36" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round" style="animation-duration:8.5s;animation-delay:-4.5s"/>
