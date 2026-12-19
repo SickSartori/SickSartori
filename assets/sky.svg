@@ -266,6 +266,7 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 <circle class="d" cx="854.6" cy="87.7" r=".7"/>
 <circle class="d" cx="854.4" cy="109.6" r=".7"/>
 <circle class="d" cx="854.7" cy="131.9" r=".7"/>
+<circle class="d" cx="854.5" cy="153.7" r=".7"/>
 <path class="l" pathLength="1" style="animation-delay:0.00s" d="M150.3 153.4L174.0 30.9L166.1 65.1L166.0 87.1L170.8 159.1"/>
 <path class="l" pathLength="1" style="animation-delay:0.35s" d="M214.9 44.0L218.6 70.7"/>
 <path class="l" pathLength="1" style="animation-delay:0.70s" d="M267.5 71.9L266.3 92.4"/>
