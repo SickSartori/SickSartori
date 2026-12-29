@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 214" width="884" height="214">
-<title>SickSartori: 3,282 contributions, drawn as a constellation</title>
+<title>SickSartori: 3,319 contributions, drawn as a constellation</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0b"/><stop offset="1" stop-color="#1c080b"/></linearGradient>
 <radialGradient id="halo"><stop offset="0" stop-color="#ff4d4d" stop-opacity=".5"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/></radialGradient>
@@ -249,7 +249,6 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 <circle class="d" cx="822.7" cy="21.9" r=".7"/>
 <circle class="d" cx="822.4" cy="109.6" r=".7"/>
 <circle class="d" cx="822.7" cy="131.9" r=".7"/>
-<circle class="d" cx="858.2" cy="48.3" r=".7"/>
 <path class="l" pathLength="1" style="animation-delay:0.00s" d="M118.3 153.4L142.0 30.9L134.1 65.1L134.0 87.1L138.8 159.1"/>
 <path class="l" pathLength="1" style="animation-delay:0.35s" d="M182.9 44.0L186.6 70.7"/>
 <path class="l" pathLength="1" style="animation-delay:0.70s" d="M235.5 71.9L234.3 92.4"/>
@@ -261,7 +260,7 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 <path class="l" pathLength="1" style="animation-delay:2.80s" d="M455.1 110.3L458.4 136.4L458.2 158.3L474.2 26.3L474.5 48.7L474.4 92.6"/>
 <path class="l" pathLength="1" style="animation-delay:3.15s" d="M602.1 114.1L602.5 136.6"/>
 <path class="l" pathLength="1" style="animation-delay:3.50s" d="M618.2 70.3L618.5 92.6L618.3 114.5L618.1 136.1L637.8 52.7L637.9 96.9L637.9 118.9L637.5 140.4L653.7 30.5L653.6 52.5L653.8 74.7L649.1 90.8L652.3 116.8L652.2 138.8L652.4 161.0L668.3 29.0L668.0 50.5L668.1 116.7"/>
-<path class="l" pathLength="1" style="animation-delay:3.85s" d="M679.5 154.9L701.1 74.0L701.3 96.1L701.5 118.4L701.2 140.0L701.4 162.3L717.6 30.4L717.3 52.1L717.5 74.3L717.1 96.0L717.3 118.1L712.6 134.3L713.0 156.7L726.7 21.9L726.8 43.9L726.6 65.8L726.6 87.8L726.4 109.6L726.5 131.6L726.8 154.1L742.9 22.1L742.7 43.9L747.4 71.8L747.1 93.4L747.1 115.4L747.2 137.5L747.2 159.5L763.3 49.7L763.5 71.8L763.4 93.8L763.1 115.4L759.9 133.4L759.8 155.2L776.1 23.6L775.7 67.1L776.0 89.5L775.8 111.2L775.6 133.1L775.9 155.4L791.8 23.2L796.5 51.2L795.5 71.8L795.1 93.5L795.3 115.6L795.0 137.3L795.2 159.5L811.4 27.8L811.1 49.3L811.3 71.6L811.5 93.8L806.5 131.7L806.8 154.0L822.5 43.6L822.8 66.0L822.6 87.7L822.5 153.7L842.2 26.3L841.9 47.8L841.8 69.8L842.0 92.0L842.0 114.0L842.2 136.2L842.1 158.2L858.3 26.3"/>
+<path class="l" pathLength="1" style="animation-delay:3.85s" d="M679.5 154.9L701.1 74.0L701.3 96.1L701.5 118.4L701.2 140.0L701.4 162.3L717.6 30.4L717.3 52.1L717.5 74.3L717.1 96.0L717.3 118.1L712.6 134.3L713.0 156.7L726.7 21.9L726.8 43.9L726.6 65.8L726.6 87.8L726.4 109.6L726.5 131.6L726.8 154.1L742.9 22.1L742.7 43.9L747.4 71.8L747.1 93.4L747.1 115.4L747.2 137.5L747.2 159.5L763.3 49.7L763.5 71.8L763.4 93.8L763.1 115.4L759.9 133.4L759.8 155.2L776.1 23.6L775.7 67.1L776.0 89.5L775.8 111.2L775.6 133.1L775.9 155.4L791.8 23.2L796.5 51.2L795.5 71.8L795.1 93.5L795.3 115.6L795.0 137.3L795.2 159.5L811.4 27.8L811.1 49.3L811.3 71.6L811.5 93.8L806.5 131.7L806.8 154.0L822.5 43.6L822.8 66.0L822.6 87.7L822.5 153.7L842.2 26.3L841.9 47.8L841.8 69.8L842.0 92.0L842.0 114.0L842.2 136.2L842.1 158.2L858.3 26.3L858.2 48.3L857.9 69.8"/>
 <circle class="h" cx="280.8" cy="90.4" r="12" fill="url(#halo)" style="animation-delay:-1.57s;animation-duration:2.59s"/>
 <circle class="h" cx="333.3" cy="52.2" r="8.8" fill="url(#halo)" style="animation-delay:-3.84s;animation-duration:3.95s"/>
 <circle class="h" cx="333.6" cy="74.5" r="8.8" fill="url(#halo)" style="animation-delay:-3.62s;animation-duration:4.12s"/>
@@ -319,6 +318,7 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 <circle class="h" cx="811.5" cy="93.8" r="8.8" fill="url(#halo)" style="animation-delay:-2.54s;animation-duration:3.17s"/>
 <circle class="h" cx="842.0" cy="114.0" r="15.2" fill="url(#halo)" style="animation-delay:-2.17s;animation-duration:3.25s"/>
 <circle class="h" cx="842.2" cy="136.2" r="12" fill="url(#halo)" style="animation-delay:-2.14s;animation-duration:2.93s"/>
+<circle class="h" cx="858.3" cy="26.3" r="8.8" fill="url(#halo)" style="animation-delay:-1.95s;animation-duration:2.82s"/>
 <circle class="s" cx="118.3" cy="153.4" r="1.6" fill="#b91c1c" style="animation-delay:-0.19s;animation-duration:4.17s"/>
 <circle class="s" cx="142.0" cy="30.9" r="1.6" fill="#b91c1c" style="animation-delay:-3.91s;animation-duration:4.00s"/>
 <circle class="s" cx="134.1" cy="65.1" r="1.6" fill="#b91c1c" style="animation-delay:-0.22s;animation-duration:2.08s"/>
@@ -458,11 +458,13 @@ text{font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d4b5b5
 <circle class="s" cx="842.0" cy="114.0" r="3.8" fill="#ffe3d6" style="animation-delay:-2.17s;animation-duration:3.25s"/>
 <circle class="s" cx="842.2" cy="136.2" r="3" fill="#ff4d4d" style="animation-delay:-2.14s;animation-duration:2.93s"/>
 <circle class="s" cx="842.1" cy="158.2" r="1.6" fill="#b91c1c" style="animation-delay:-1.86s;animation-duration:3.07s"/>
-<circle class="s" cx="858.3" cy="26.3" r="1.6" fill="#b91c1c" style="animation-delay:-1.95s;animation-duration:2.82s"/>
+<circle class="s" cx="858.3" cy="26.3" r="2.2" fill="#dc2626" style="animation-delay:-1.95s;animation-duration:2.82s"/>
+<circle class="s" cx="858.2" cy="48.3" r="1.6" fill="#b91c1c" style="animation-delay:-1.92s;animation-duration:3.10s"/>
+<circle class="s" cx="857.9" cy="69.8" r="1.6" fill="#b91c1c" style="animation-delay:-2.14s;animation-duration:2.93s"/>
 <rect class="w" x="-140" y="0" width="140" height="214" fill="url(#sw)"/>
 <line class="m" x1="40" y1="6" x2="104" y2="42" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round" style="animation-duration:6.5s;animation-delay:-1s"/>
 <line class="m" x1="371" y1="0" x2="435" y2="36" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round" style="animation-duration:8.5s;animation-delay:-4.5s"/>
 <line class="m" x1="548" y1="4" x2="612" y2="40" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round" style="animation-duration:11s;animation-delay:-7s"/>
 </g>
-<text x="26" y="200">3,282 contributions · 140 active days · longest streak 26 days</text>
+<text x="26" y="200">3,319 contributions · 142 active days · longest streak 26 days</text>
 </svg>
